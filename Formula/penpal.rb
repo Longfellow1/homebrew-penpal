@@ -151,6 +151,16 @@ class Penpal < Formula
     sha256 "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193"
   end
 
+  resource "PyYAML" do
+    if Hardware::CPU.arm?
+      url "https://files.pythonhosted.org/packages/8b/87/1a880870af3b20046734a240d26cef63c8233c4decbed3cdcc8d04314004/pyyaml-6.0.5-cp313-cp313-macosx_11_0_arm64.whl"
+      sha256 "a4b16f83777eef76db37cc56ff6a00db7a9fd140e3b3eac8e3c10ba8bde7fe9b"
+    else
+      url "https://files.pythonhosted.org/packages/1e/43/c553cdb235ab3a2f7d85e805c2df2f1cc6a39efaa992b61bd3427c57fc25/pyyaml-6.0.5-cp313-cp313-macosx_10_15_x86_64.whl"
+      sha256 "6d8c1a4960ce9ce489d7495ee344dda3234bab80c187a1d916d9516a7eb88846"
+    end
+  end
+
   resource "pyobjc-core" do
     url "https://files.pythonhosted.org/packages/1b/ed/a8bf040caf3704023d74086b7fb96cf4ed2e844e24bd94e5248ba214b700/pyobjc_core-12.2.2-cp313-cp313-macosx_10_13_universal2.whl"
     sha256 "950bd2d9c74634398c4e3d24ef2f213d4e23d705083697464fa67afedc53c1ad"
@@ -244,6 +254,16 @@ class Penpal < Formula
   resource "uvicorn" do
     url "https://files.pythonhosted.org/packages/38/0c/b54a4fdd7f90a3af8b02ebc9ce6712c2c208b7926a2f7bad95c33ebbe943/uvicorn-0.54.0-py3-none-any.whl"
     sha256 "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf"
+  end
+
+  resource "zstandard" do
+    if Hardware::CPU.arm?
+      url "https://files.pythonhosted.org/packages/61/a4/731240e4eafeaf994e16b7aaa67f55e1c9b2f39e51bce050599e2ed1cb2d/zstandard-0.26.0-cp313-cp313-macosx_11_0_arm64.whl"
+      sha256 "884483bc654d345b70a8e219a5711967366d5ee9f5eb4e3e73702f66a0c6ed6d"
+    else
+      url "https://files.pythonhosted.org/packages/11/aa/65538379e9951d7e03273af74f0b3e90d5dfcc917fe59d6d51f7154d38ab/zstandard-0.26.0-cp313-cp313-macosx_10_13_x86_64.whl"
+      sha256 "18c9ec7ddfef93020c2b642a0ab7c18344aa0e3e74e17d74c202a33b97e41624"
+    end
   end
 
   def install
