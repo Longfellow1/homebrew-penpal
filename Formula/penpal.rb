@@ -3,9 +3,9 @@ class Penpal < Formula
 
   desc "The local memory all your AIs share"
   homepage "https://github.com/Longfellow1/penpal"
-  url "https://github.com/Longfellow1/penpal/archive/refs/tags/v0.4.1.tar.gz"
-  version "0.4.1"
-  sha256 "29fba6c29ef0af53f2e47e9e53db8ad6cf82e76fd4085b8241cc0ccb9d25a420"
+  url "https://github.com/Longfellow1/penpal/archive/refs/tags/v0.5.0.tar.gz"
+  version "0.5.0"
+  sha256 "429f38e5c40be669ae785a1513a73522a1eae665ea361887e58f8e6b41585f06"
   license "Apache-2.0"
   head "https://github.com/Longfellow1/penpal.git", branch: "main"
 
@@ -281,7 +281,7 @@ class Penpal < Formula
     system python, "-m", "pip", "--python=#{libexec}/bin/python", "install", "--no-deps", "--no-build-isolation",
            "--no-compile", "#{buildpath}[macos]"
     bin.install_symlink libexec/"bin/penpal"
-    bin.install_symlink libexec/"bin/keypulse"
+    bin.install_symlink libexec/"bin/penpal-mcp"
   end
 
   def caveats
