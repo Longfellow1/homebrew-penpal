@@ -3,9 +3,9 @@ class Penpal < Formula
 
   desc "The local memory all your AIs share"
   homepage "https://github.com/Longfellow1/penpal"
-  url "https://github.com/Longfellow1/penpal/archive/refs/tags/v0.5.1.tar.gz"
-  version "0.5.1"
-  sha256 "8866b44289a95c2382d1a455f6448d563ba84e9ceb24853a429315ebaa35599f"
+  url "https://github.com/Longfellow1/penpal/archive/refs/tags/v0.6.0.tar.gz"
+  version "0.6.0"
+  sha256 "7bac5d545575365d7bb92148dc0c37694d36e273ecacfcc9f9a034545c6b9b29"
   license "Apache-2.0"
   head "https://github.com/Longfellow1/penpal.git", branch: "main"
 
